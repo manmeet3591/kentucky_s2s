@@ -113,10 +113,18 @@
   ],
   "available_issues": [
     {
+      "id": "20261126",
+      "date": "2026-11-26",
+      "initialization": "2026-11-26T00:00:00Z",
+      "is_latest": true,
+      "aircast_file": "data/forecasts/aircast/20261126.json",
+      "ifs_file": "data/forecasts/ifs/20261126.json"
+    },
+    {
       "id": "20261123",
       "date": "2026-11-23",
       "initialization": "2026-11-23T00:00:00Z",
-      "is_latest": true,
+      "is_latest": false,
       "aircast_file": "data/forecasts/aircast/20261123.json",
       "ifs_file": "data/forecasts/ifs/20261123.json"
     },
@@ -223,23 +231,15 @@
       "is_latest": false,
       "aircast_file": "data/forecasts/aircast/20261012.json",
       "ifs_file": "data/forecasts/ifs/20261012.json"
-    },
-    {
-      "id": "20261008",
-      "date": "2026-10-08",
-      "initialization": "2026-10-08T00:00:00Z",
-      "is_latest": false,
-      "aircast_file": "data/forecasts/aircast/20261008.json",
-      "ifs_file": "data/forecasts/ifs/20261008.json"
     }
   ],
   "latest_issue": {
-    "id": "20261123",
-    "date": "2026-11-23",
-    "initialization": "2026-11-23T00:00:00Z",
+    "id": "20261126",
+    "date": "2026-11-26",
+    "initialization": "2026-11-26T00:00:00Z",
     "is_latest": true,
-    "aircast_file": "data/forecasts/aircast/20261123.json",
-    "ifs_file": "data/forecasts/ifs/20261123.json"
+    "aircast_file": "data/forecasts/aircast/20261126.json",
+    "ifs_file": "data/forecasts/ifs/20261126.json"
   },
-  "last_updated": "2026-11-23T16:36:01Z"
+  "last_updated": "2026-11-26T15:52:22Z"
 }
